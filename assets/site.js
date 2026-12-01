@@ -7,7 +7,6 @@ var T = EN ? {
   ask: 'Question from the audience', speak: 'Fanny Hensel speaks',
   play: 'Play', pause: 'Pause', copy: 'Copy', copied: 'Copied ✓',
   bandPause: 'Pause names', bandPlay: 'Move names',
-  video: 'ComposerMeet: Audience dialogue with Fanny Hensel',
   lines: [
     'What was the story behind the Sunday concerts?',
     'On Sundays we gathered the finest musicians in Berlin. My “Sunday concerts” were salon and rehearsal stage at once.',
@@ -19,7 +18,6 @@ var T = EN ? {
   ask: 'Frage aus dem Publikum', speak: 'Fanny Hensel spricht',
   play: 'Abspielen', pause: 'Anhalten', copy: 'Kopieren', copied: 'Kopiert ✓',
   bandPause: 'Namen anhalten', bandPlay: 'Namen bewegen',
-  video: 'ComposerMeet: Publikumsdialog mit Fanny Hensel',
   lines: [
     'Welche Bewandtnis hatte es mit den Sonntagsmusiken auf sich?',
     'An Sonntagen versammelten wir die besten Musiker Berlins. Meine „Sonntagsmusiken“ waren Salon und Probebühne zugleich.',
@@ -417,20 +415,20 @@ var T = EN ? {
   });
 })();
 
-// YouTube erst nach Klick laden (Datenschutz + Performance)
+// YouTube erst nach Klick laden (Datenschutz + Performance), für jedes Video einzeln
 (function () {
-  var facade = document.getElementById('video-facade');
-  if (!facade) return;
-  var consent = document.getElementById('vf-consent');
-  facade.hidden = false;
-  facade.addEventListener('click', function () {
-    var iframe = document.createElement('iframe');
-    iframe.src = 'https://www.youtube-nocookie.com/embed/RFo1mFihDnw?rel=0&autoplay=1';
-    iframe.title = T.video;
-    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-    iframe.setAttribute('allowfullscreen', '');
-    facade.replaceWith(iframe);
-    if (consent) consent.remove();
+  Array.prototype.forEach.call(document.querySelectorAll('.video-facade[data-yt]'), function (facade) {
+    var consent = facade.parentNode.querySelector('.vf-consent');
+    facade.hidden = false;
+    facade.addEventListener('click', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + facade.getAttribute('data-yt') + '?rel=0&autoplay=1';
+      iframe.title = facade.getAttribute('data-title');
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.setAttribute('allowfullscreen', '');
+      facade.replaceWith(iframe);
+      if (consent) consent.remove();
+    });
   });
 })();
 
