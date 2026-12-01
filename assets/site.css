@@ -369,14 +369,14 @@ html:not(.js) .seg-panel-title { display: block; grid-column: 1 / -1; font-size:
 
 /* Namenswolke: wer ins Gespräch kommen kann */
 .names { padding-top: var(--section-gap-s); }
-.names .section-head { margin-bottom: var(--space-xl); }
-.nm-cloud { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: var(--space-md) var(--space-xl); padding-block: var(--space-xl); border-block: var(--rule-hair) solid var(--color-rule); }
-.nm { display: inline-grid; justify-items: center; gap: var(--space-2xs); padding: var(--space-xs) var(--space-2xs); border: 0; background: none; color: var(--color-ink); text-align: center; }
+.names .section-head { margin-bottom: var(--space-lg); }
+.nm-cloud { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 var(--space-md); padding-block: var(--space-md); border-block: var(--rule-hair) solid var(--color-rule); }
+.nm { display: inline-grid; justify-items: center; gap: 0; padding: var(--space-2xs); border: 0; background: none; color: var(--color-ink); text-align: center; }
 .nm-name { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--display-weight); letter-spacing: -0.01em; line-height: 1.05; white-space: nowrap; }
-.nm-field { font-size: var(--text-xs); color: var(--color-muted); letter-spacing: 0.02em; }
-.nm--l .nm-name { font-size: var(--text-3xl); }
-.nm--m .nm-name { font-size: var(--text-2xl); }
-.nm--s .nm-name { font-size: var(--text-lg); }
+.nm-field { font-size: 0.75rem; line-height: 1.3; color: var(--color-muted); letter-spacing: 0.02em; }
+.nm--l .nm-name { font-size: var(--text-xl); }
+.nm--m .nm-name { font-size: var(--text-lg); }
+.nm--s .nm-name { font-size: var(--text-md); }
 .nm-done { display: inline-block; width: 0.5em; height: 0.5em; margin-left: 0.25em; border-radius: var(--radius-round); background: var(--color-accent); vertical-align: 0.5em; }
 .nm[data-persona="hensel"] .nm-name { color: var(--color-persona-hensel); }
 .nm[data-persona="schoenberg"] .nm-name { color: var(--color-persona-schoenberg); }
@@ -386,10 +386,10 @@ button.nm:hover { background: var(--color-paper-2); }
 button.nm:active { background: var(--color-paper-3); }
 button.nm[aria-pressed="true"] { border-bottom-color: var(--color-accent); }
 button.nm[aria-pressed="true"] .nm-name { text-decoration-color: transparent; }
-.nm-question { min-height: 3.2em; margin-top: var(--space-lg); font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--display-weight); font-size: var(--text-2xl); line-height: 1.25; text-align: center; text-wrap: balance; }
+.nm-after { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-sm) var(--gap-columns); align-items: start; margin-top: var(--space-md); }
+.nm-question { min-height: 2.6em; font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--display-weight); font-size: var(--text-xl); line-height: 1.25; text-wrap: balance; }
 .nm-question .nm-who { display: block; margin-bottom: var(--space-2xs); font-family: var(--font-body); font-stretch: 100%; font-size: var(--text-sm); font-weight: 600; color: var(--color-accent); letter-spacing: 0; }
-.nm-foot { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); margin-top: var(--space-xl); }
-.nm-foot p { grid-column: 3 / 11; color: var(--color-ink-2); text-align: center; max-width: none; }
+.nm-foot p { color: var(--color-ink-2); font-size: var(--text-sm); max-width: none; }
 .nm-foot b { color: var(--color-ink); font-weight: 600; }
 .nm-foot .nm-done { vertical-align: 0.1em; margin: 0 0.4em 0 0; }
 .nm-band-ctrl { display: none; }
@@ -476,12 +476,12 @@ button.nm[aria-pressed="true"] .nm-name { text-decoration-color: transparent; }
   .praxis-grid .section-head { margin-bottom: var(--space-xl); }
   .seg-panel { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .statement .quote, .statement-text { grid-column: 1 / -1; }
-  .ref-proof p, .nm-foot p { grid-column: 1 / -1; }
+  .ref-proof p { grid-column: 1 / -1; }
+  .nm-after { grid-template-columns: minmax(0, 1fr); }
   .ways, .ways-notes, .rights-grid { grid-template-columns: minmax(0, 1fr); }
   .way { padding: var(--space-lg); }
-  .nm-cloud { gap: var(--space-sm) var(--space-lg); }
-  .nm--l .nm-name { font-size: var(--text-2xl); }
-  .nm--m .nm-name { font-size: var(--text-xl); }
+  .nm--l .nm-name { font-size: var(--text-xl); }
+  .nm--m .nm-name { font-size: var(--text-lg); }
   .about-grid, .contact-grid, .footer-inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
 }
 @media (max-width: 40rem) {
@@ -511,16 +511,16 @@ button.nm[aria-pressed="true"] .nm-name { text-decoration-color: transparent; }
   .vf-consent { top: var(--space-xs); left: var(--space-xs); right: var(--space-xs); font-size: var(--text-xs); }
   .footer-cols { grid-template-columns: minmax(0, 1fr); }
   .ref-proof p { font-size: var(--text-xl); padding-left: var(--space-md); }
-  .nm-question { font-size: var(--text-xl); }
+  .nm-question { font-size: var(--text-lg); min-height: 0; }
   .way p { font-size: var(--text-md); }
   /* Namen als langsam laufendes Band in zwei Zeilen */
   .js .nm-wrap { margin-inline: calc(-1 * var(--gutter)); overflow: hidden; border-block: var(--rule-hair) solid var(--color-rule); }
-  .js .nm-cloud.is-band { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); justify-content: start; align-items: baseline; gap: var(--space-xs) 0; width: max-content; padding-block: var(--space-md); border-block: 0; animation: nm-run 140s linear infinite; }
+  .js .nm-cloud.is-band { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); justify-content: start; align-items: baseline; gap: var(--space-2xs) 0; width: max-content; padding-block: var(--space-sm); border-block: 0; animation: nm-run 140s linear infinite; }
   .js .nm-cloud.is-band .nm { margin-right: var(--space-lg); }
   .js .nm-cloud.is-band.paused { animation-play-state: paused; }
   .js .nm-cloud.is-still { width: auto; overflow-x: auto; animation: none; }
-  .nm--l .nm-name, .nm--m .nm-name { font-size: var(--text-xl); }
-  .nm--s .nm-name { font-size: var(--text-lg); }
+  .nm--l .nm-name, .nm--m .nm-name { font-size: var(--text-lg); }
+  .nm--s .nm-name { font-size: var(--text-md); }
   .js .nm-band-ctrl:not([hidden]) { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; margin-top: var(--space-sm); padding: var(--space-xs) var(--space-md); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-control); background: transparent; font-size: var(--text-sm); font-weight: 600; cursor: pointer; }
   .nm-band-ctrl:hover { background: var(--color-paper-3); }
   .nm-band-ctrl .ic-play { display: none; }
