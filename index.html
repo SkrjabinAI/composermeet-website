@@ -40,7 +40,7 @@
   "award": "Honorable Mention, „The next THING“, Venture Team Kultur, April 2026"
 }
 </script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261201">
 <script>document.documentElement.classList.add('js');</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f8e57901-327e-4e88-80ad-6790bf449156" data-do-not-track="true"></script>
 </head>
@@ -54,9 +54,9 @@
       <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
         <a href="#referenz">Referenz</a>
         <a href="#konzept">Konzept</a>
+        <a href="#termine">Termine</a>
         <a href="#haeuser">Für Ihr Haus</a>
         <a href="#angebot">Angebot</a>
-        <a href="#termine">Termine</a>
         <a href="#ueber">Über</a>
         <a href="#kontakt">Kontakt</a>
         <a class="lang-switch" href="en/" hreflang="en" lang="en" aria-label="English version" data-umami-event="sprache" data-umami-event-ziel="en">EN</a>
@@ -278,6 +278,130 @@
     </div>
   </section>
 
+  <!-- 11. Termine: Demnächst & Rückblick
+       Termine mit data-end wandern nach Ablauf automatisch (per JS) in den Rückblick. -->
+  <section class="section" id="termine">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Wo ComposerMeet zu erleben ist.</h2>
+      </div>
+
+      <div class="ev-upcoming-head reveal">
+        <h3>Demnächst</h3>
+      </div>
+      <div class="ev-upcoming reveal" id="ev-upcoming">
+        <!-- Kommende Termine als <article class="ev-card" data-date="JJJJ-MM-TT" data-end="JJJJ-MM-TT">; ohne Foto mit der Klasse ev-card--text -->
+        <article class="ev-card ev-card--text" data-date="2026-12-01" data-end="2026-12-01">
+          <p class="ev-date"><time datetime="2026-12-01"><span class="ev-date-day">1.</span><span class="ev-date-month">Dezember 2026</span></time></p>
+          <div class="ev-body">
+            <h3>DARIAH-CH Study Day 2026</h3>
+            <p class="ev-place">Universität Genf</p>
+            <p>Vorstellung von ComposerMeet beim fünften Study Day des Schweizer Konsortiums DARIAH-CH. Thema ist KI in den Digital Humanities, in Lehre, Forschung und Datenmanagement.</p>
+            <p class="ev-link"><a href="https://www.dariah.ch/study-day-2026" rel="noopener" data-umami-event="termin-link" data-umami-event-termin="dariah-study-day">Zum Programm</a></p>
+          </div>
+        </article>
+        <article class="ev-card ev-card--text" data-date="2026-12-03" data-end="2026-12-03">
+          <p class="ev-date"><time datetime="2026-12-03"><span class="ev-date-day">3.</span><span class="ev-date-month">Dezember 2026</span></time></p>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-12-03T14:45">14.45 Uhr</time><span>München</span></p>
+            <h3>Kunst und KI: Open Spaces?</h3>
+            <p class="ev-place">Hochschule für Fernsehen und Film München</p>
+            <p>Célest Lang stellt ComposerMeet im Block „Best Practice“ vor. Der Tag versammelt Beiträge aus Film-, Kunst- und Musikhochschulen zum Thema Kunst und KI.</p>
+          </div>
+        </article>
+      </div>
+      <p class="ev-empty" id="ev-empty" hidden>Derzeit keine öffentlichen Termine. Anfragen gern per E-Mail.</p>
+
+      <div class="ev-past-head reveal">
+        <h3>Rückblick</h3>
+        <div class="ev-nav" id="ev-nav" hidden>
+          <button type="button" id="ev-prev" aria-label="Zurück">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>
+          </button>
+          <button type="button" id="ev-next" aria-label="Weiter">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="ev-past reveal" id="ev-past" tabindex="0" aria-label="Rückblick: vergangene Stationen">
+        <article class="ev-card ev-card--pinned" data-date="2026-10-03" data-persona="schoenberg" data-pinned>
+          <div class="ev-media"><span class="ev-badge ev-badge--pin"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M10.5 1.5l4 4-1.6.6-2.6 2.6.4 3.6-1.3 1.3-2.8-2.8L2.3 15 1 13.7l4.2-4.3-2.8-2.8 1.3-1.3 3.6.4 2.6-2.6z"/></svg>Angepinnt</span><img src="assets/asc-lange-nacht.jpg" alt="Célest Lang präsentiert ComposerMeet im Arnold Schönberg Center, dahinter der KI-Avatar von Arnold Schönberg" loading="lazy" width="1000" height="562" style="object-position: 55% 50%"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-10-03T22:00">3. Oktober 2026, 22 Uhr</time><span>Wien</span></p>
+            <h3>Lange Nacht der Museen</h3>
+            <p class="ev-place">Arnold Schönberg Center</p>
+            <p>Präsentation von ComposerMeet und Start der Schönberg-Installation.</p>
+            <p class="ev-credit">Foto: Arnold Schönberg Center</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-11-25" data-end="2026-11-25">
+          <div class="ev-media ev-media--stack"><img src="assets/lil-echoes-slide.jpg" alt="Folie der ComposerMeet-Präsentation beim Projektstart LIL-ECHOES, mit ComposerMeet-Text, einem Bühnenbild mit KI-Avatar und den Logos von LIL-ECHOES und der Europäischen Union, links ein Banner des XR HUB Bavaria" loading="lazy" width="1200" height="722"><img src="assets/lil-echoes-raum.jpg" alt="Célest Lang im XR HUB Bavaria, links die Schönberg-Installation mit dem KI-Avatar von Arnold Schönberg auf dem Bildschirm, rechts das Logo des XR HUB Bavaria" loading="lazy" width="1200" height="698"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-11-25T18:00">25. November 2026, 18 Uhr</time><span>München</span></p>
+            <h3>Projektstart LIL-ECHOES</h3>
+            <p class="ev-place">XR LAB im Forum der Zukunft</p>
+            <p>ComposerMeet wurde auf Einladung des XR HUB Bavaria beim Auftakt des Horizon-Europe-Projekts LIL-ECHOES als Showcase vorgestellt.</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-10-24">
+          <div class="ev-media ev-media--duo"><img src="assets/xplorer-poster.jpg" alt="Poster von ComposerMeet beim Xplorer Day: historische Persönlichkeiten als KI-Avatare, die Fragen von Schüler*innen beantworten" loading="lazy" width="800" height="797" style="object-position: 50% 30%"><img src="assets/xplorer-halle.jpg" alt="Namensschild von Célest Lang für ComposerMeet beim Xplorer Day im Deutschen Museum Verkehrszentrum" loading="lazy" width="800" height="739" style="object-position: 30% 70%"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-10-24">24. Oktober 2026</time><span>München</span></p>
+            <h3>Xplorer Day</h3>
+            <p class="ev-place">Deutsches Museum Verkehrszentrum</p>
+            <p>ComposerMeet zum Selbstausprobieren beim Xplorer Day des XR Hub, mit dem Schwerpunkt auf dem Einsatz in Schule und Bildung.</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-09-11">
+          <div class="ev-media ev-media--duo"><img src="assets/imbra-roundtable.jpg" alt="Célest Lang beim Roundtable der IMBRA-Konferenz" loading="lazy" width="900" height="419" style="object-position: 50% 35%"><img src="assets/imbra-vortrag.jpg" alt="Célest Lang bei seinem Vortrag auf der IMBRA-Konferenz im Gasteig" loading="lazy" width="826" height="900" style="object-position: 72% 22%"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-09-11">11. September 2026</time><span>München</span></p>
+            <h3>IMBRA-Konferenz</h3>
+            <p class="ev-place">17. International Music Business Research Days</p>
+            <p>Célest Lang als Speaker und beim Roundtable zum Thema „Music and Entrepreneurship“.</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-09-09">
+          <div class="ev-media ev-media--duo"><img src="assets/linz-festivalpass.jpg" alt="Festivalpass der Ars Electronica 2026 und Ausweis der Cross-Innovation-Reise von Bayern Innovativ, beide auf den Namen Célest Lang" loading="lazy" width="800" height="837" style="object-position: 55% 40%"><img src="assets/linz-poster.jpg" alt="Poster von Célest Lang zu ComposerMeet bei der Ars Electronica 2026" loading="lazy" width="800" height="778" style="object-position: 30% 0%"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><time datetime="2026-09-09">9. und 10. September 2026</time><span>Linz</span></p>
+            <h3>Ars Electronica 2026</h3>
+            <p class="ev-place">Cross-Innovation-Reise</p>
+            <p>Mit ComposerMeet Teil der Cross-Innovation-Reise von Bayern Innovativ zur Ars Electronica.</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-04-01">
+          <div class="ev-media"><img src="assets/award-ceremony.jpg" alt="Verleihung der Honorable Mention bei „The next THING“" loading="lazy" width="342" height="512" style="object-position: 50% 30%"></div>
+          <div class="ev-body">
+            <p class="ev-meta">April 2026</p>
+            <h3>„The next THING“</h3>
+            <p class="ev-place">Venture Team Kultur</p>
+            <p>Honorable Mention für ein quellenfundiertes, KI-basiertes Vermittlungsformat.</p>
+            <p class="ev-credit">Foto: Venture Team Kultur (Yolanda Castillo-Kuchenbecker)</p>
+          </div>
+        </article>
+        <article class="ev-card" data-date="2026-02-01" data-persona="hensel">
+          <div class="ev-media"><img src="assets/video-poster.jpg" alt="Pilotfolge mit Fanny Hensel an der HMTM München" loading="lazy" width="1067" height="600"></div>
+          <div class="ev-body">
+            <p class="ev-meta"><span>Februar 2026</span><span>München</span></p>
+            <h3>Pilotfolge Fanny Hensel</h3>
+            <p class="ev-place">Hochschule für Musik und Theater München</p>
+            <p>Die erste Live-Umsetzung von ComposerMeet im Rahmen von XPLORE, dem Wettbewerb der HMTM für neue Konzertformate: ein Konzert, in dem das Publikum mit Fanny Hensel ins Gespräch kam.</p>
+            <p class="ev-credit">Foto: Jakob Schad</p>
+          </div>
+        </article>
+        <article class="ev-card ev-card--text" data-date="2025">
+          <p class="ev-date"><time datetime="2025"><span class="ev-date-day">2025/2026</span><span class="ev-date-month">Der Anfang</span></time></p>
+          <div class="ev-body">
+            <h3>STARTER-Förderung</h3>
+            <p class="ev-place">Venture Team Kultur der bayerischen Kunsthochschulen</p>
+            <p>Hier begann ComposerMeet: Aufnahme in das STARTER-Programm des Venture Team Kultur, Förderzeitraum 2025/2026.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- 4. Für Ihr Haus -->
   <section class="section" id="haeuser">
     <div class="container">
@@ -491,130 +615,6 @@
     </div>
   </section>
 
-  <!-- 11. Termine: Demnächst & Rückblick
-       Termine mit data-end wandern nach Ablauf automatisch (per JS) in den Rückblick. -->
-  <section class="section" id="termine">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Wo ComposerMeet zu erleben ist.</h2>
-      </div>
-
-      <div class="ev-upcoming-head reveal">
-        <h3>Demnächst</h3>
-      </div>
-      <div class="ev-upcoming reveal" id="ev-upcoming">
-        <!-- Kommende Termine als <article class="ev-card" data-date="JJJJ-MM-TT" data-end="JJJJ-MM-TT">; ohne Foto mit der Klasse ev-card--text -->
-        <article class="ev-card ev-card--text" data-date="2026-12-01" data-end="2026-12-01">
-          <p class="ev-date"><time datetime="2026-12-01"><span class="ev-date-day">1.</span><span class="ev-date-month">Dezember 2026</span></time></p>
-          <div class="ev-body">
-            <h3>DARIAH-CH Study Day 2026</h3>
-            <p class="ev-place">Universität Genf</p>
-            <p>Vorstellung von ComposerMeet beim fünften Study Day des Schweizer Konsortiums DARIAH-CH. Thema ist KI in den Digital Humanities, in Lehre, Forschung und Datenmanagement.</p>
-            <p class="ev-link"><a href="https://www.dariah.ch/study-day-2026" rel="noopener" data-umami-event="termin-link" data-umami-event-termin="dariah-study-day">Zum Programm</a></p>
-          </div>
-        </article>
-        <article class="ev-card ev-card--text" data-date="2026-12-03" data-end="2026-12-03">
-          <p class="ev-date"><time datetime="2026-12-03"><span class="ev-date-day">3.</span><span class="ev-date-month">Dezember 2026</span></time></p>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-12-03T14:45">14.45 Uhr</time><span>München</span></p>
-            <h3>Kunst und KI: Open Spaces?</h3>
-            <p class="ev-place">Hochschule für Fernsehen und Film München</p>
-            <p>Célest Lang stellt ComposerMeet im Block „Best Practice“ vor. Der Tag versammelt Beiträge aus Film-, Kunst- und Musikhochschulen zum Thema Kunst und KI.</p>
-          </div>
-        </article>
-      </div>
-      <p class="ev-empty" id="ev-empty" hidden>Derzeit keine öffentlichen Termine. Anfragen gern per E-Mail.</p>
-
-      <div class="ev-past-head reveal">
-        <h3>Rückblick</h3>
-        <div class="ev-nav" id="ev-nav" hidden>
-          <button type="button" id="ev-prev" aria-label="Zurück">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>
-          </button>
-          <button type="button" id="ev-next" aria-label="Weiter">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="ev-past reveal" id="ev-past" tabindex="0" aria-label="Rückblick: vergangene Stationen">
-        <article class="ev-card ev-card--pinned" data-date="2026-10-03" data-persona="schoenberg" data-pinned>
-          <div class="ev-media"><span class="ev-badge ev-badge--pin"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M10.5 1.5l4 4-1.6.6-2.6 2.6.4 3.6-1.3 1.3-2.8-2.8L2.3 15 1 13.7l4.2-4.3-2.8-2.8 1.3-1.3 3.6.4 2.6-2.6z"/></svg>Angepinnt</span><img src="assets/asc-lange-nacht.jpg" alt="Célest Lang präsentiert ComposerMeet im Arnold Schönberg Center, dahinter der KI-Avatar von Arnold Schönberg" loading="lazy" width="1000" height="562" style="object-position: 55% 50%"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-10-03T22:00">3. Oktober 2026, 22 Uhr</time><span>Wien</span></p>
-            <h3>Lange Nacht der Museen</h3>
-            <p class="ev-place">Arnold Schönberg Center</p>
-            <p>Präsentation von ComposerMeet und Start der Schönberg-Installation.</p>
-            <p class="ev-credit">Foto: Arnold Schönberg Center</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-11-25" data-end="2026-11-25">
-          <div class="ev-media ev-media--stack"><img src="assets/lil-echoes-slide.jpg" alt="Folie der ComposerMeet-Präsentation beim Projektstart LIL-ECHOES, mit ComposerMeet-Text, einem Bühnenbild mit KI-Avatar und den Logos von LIL-ECHOES und der Europäischen Union, links ein Banner des XR HUB Bavaria" loading="lazy" width="1200" height="722"><img src="assets/lil-echoes-raum.jpg" alt="Célest Lang im XR HUB Bavaria, links die Schönberg-Installation mit dem KI-Avatar von Arnold Schönberg auf dem Bildschirm, rechts das Logo des XR HUB Bavaria" loading="lazy" width="1200" height="698"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-11-25T18:00">25. November 2026, 18 Uhr</time><span>München</span></p>
-            <h3>Projektstart LIL-ECHOES</h3>
-            <p class="ev-place">XR LAB im Forum der Zukunft</p>
-            <p>ComposerMeet wurde auf Einladung des XR HUB Bavaria beim Auftakt des Horizon-Europe-Projekts LIL-ECHOES als Showcase vorgestellt.</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-10-24">
-          <div class="ev-media ev-media--duo"><img src="assets/xplorer-poster.jpg" alt="Poster von ComposerMeet beim Xplorer Day: historische Persönlichkeiten als KI-Avatare, die Fragen von Schüler*innen beantworten" loading="lazy" width="800" height="797" style="object-position: 50% 30%"><img src="assets/xplorer-halle.jpg" alt="Namensschild von Célest Lang für ComposerMeet beim Xplorer Day im Deutschen Museum Verkehrszentrum" loading="lazy" width="800" height="739" style="object-position: 30% 70%"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-10-24">24. Oktober 2026</time><span>München</span></p>
-            <h3>Xplorer Day</h3>
-            <p class="ev-place">Deutsches Museum Verkehrszentrum</p>
-            <p>ComposerMeet zum Selbstausprobieren beim Xplorer Day des XR Hub, mit dem Schwerpunkt auf dem Einsatz in Schule und Bildung.</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-09-11">
-          <div class="ev-media ev-media--duo"><img src="assets/imbra-roundtable.jpg" alt="Célest Lang beim Roundtable der IMBRA-Konferenz" loading="lazy" width="900" height="419" style="object-position: 50% 35%"><img src="assets/imbra-vortrag.jpg" alt="Célest Lang bei seinem Vortrag auf der IMBRA-Konferenz im Gasteig" loading="lazy" width="826" height="900" style="object-position: 72% 22%"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-09-11">11. September 2026</time><span>München</span></p>
-            <h3>IMBRA-Konferenz</h3>
-            <p class="ev-place">17. International Music Business Research Days</p>
-            <p>Célest Lang als Speaker und beim Roundtable zum Thema „Music and Entrepreneurship“.</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-09-09">
-          <div class="ev-media ev-media--duo"><img src="assets/linz-festivalpass.jpg" alt="Festivalpass der Ars Electronica 2026 und Ausweis der Cross-Innovation-Reise von Bayern Innovativ, beide auf den Namen Célest Lang" loading="lazy" width="800" height="837" style="object-position: 55% 40%"><img src="assets/linz-poster.jpg" alt="Poster von Célest Lang zu ComposerMeet bei der Ars Electronica 2026" loading="lazy" width="800" height="778" style="object-position: 30% 0%"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><time datetime="2026-09-09">9. und 10. September 2026</time><span>Linz</span></p>
-            <h3>Ars Electronica 2026</h3>
-            <p class="ev-place">Cross-Innovation-Reise</p>
-            <p>Mit ComposerMeet Teil der Cross-Innovation-Reise von Bayern Innovativ zur Ars Electronica.</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-04-01">
-          <div class="ev-media"><img src="assets/award-ceremony.jpg" alt="Verleihung der Honorable Mention bei „The next THING“" loading="lazy" width="342" height="512" style="object-position: 50% 30%"></div>
-          <div class="ev-body">
-            <p class="ev-meta">April 2026</p>
-            <h3>„The next THING“</h3>
-            <p class="ev-place">Venture Team Kultur</p>
-            <p>Honorable Mention für ein quellenfundiertes, KI-basiertes Vermittlungsformat.</p>
-            <p class="ev-credit">Foto: Venture Team Kultur (Yolanda Castillo-Kuchenbecker)</p>
-          </div>
-        </article>
-        <article class="ev-card" data-date="2026-02-01" data-persona="hensel">
-          <div class="ev-media"><img src="assets/video-poster.jpg" alt="Pilotfolge mit Fanny Hensel an der HMTM München" loading="lazy" width="1067" height="600"></div>
-          <div class="ev-body">
-            <p class="ev-meta"><span>Februar 2026</span><span>München</span></p>
-            <h3>Pilotfolge Fanny Hensel</h3>
-            <p class="ev-place">Hochschule für Musik und Theater München</p>
-            <p>Die erste Live-Umsetzung von ComposerMeet im Rahmen von XPLORE, dem Wettbewerb der HMTM für neue Konzertformate: ein Konzert, in dem das Publikum mit Fanny Hensel ins Gespräch kam.</p>
-            <p class="ev-credit">Foto: Jakob Schad</p>
-          </div>
-        </article>
-        <article class="ev-card ev-card--text" data-date="2025">
-          <p class="ev-date"><time datetime="2025"><span class="ev-date-day">2025/2026</span><span class="ev-date-month">Der Anfang</span></time></p>
-          <div class="ev-body">
-            <h3>STARTER-Förderung</h3>
-            <p class="ev-place">Venture Team Kultur der bayerischen Kunsthochschulen</p>
-            <p>Hier begann ComposerMeet: Aufnahme in das STARTER-Programm des Venture Team Kultur, Förderzeitraum 2025/2026.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <!-- 12. Über -->
   <section class="section" id="ueber">
     <div class="container about-grid">
@@ -688,6 +688,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261201"></script>
 </body>
 </html>
