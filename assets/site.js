@@ -418,7 +418,7 @@ var T = EN ? {
 // YouTube erst nach Klick laden (Datenschutz + Performance), für jedes Video einzeln
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('.video-facade[data-yt]'), function (facade) {
-    var consent = facade.parentNode.querySelector('.vf-consent');
+    var consent = (facade.closest('figure') || facade.parentNode).querySelector('.vf-consent');
     facade.hidden = false;
     facade.addEventListener('click', function () {
       var iframe = document.createElement('iframe');

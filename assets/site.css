@@ -272,6 +272,14 @@ body, .site-header, .band:not(.contact), .bespoke { background-image: var(--text
 .vf-text { display: grid; gap: var(--space-2xs); }
 .video-facade .vf-title { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--display-weight); font-size: var(--text-2xl); line-height: 1.15; }
 .video-facade .vf-note { font-size: var(--text-sm); color: var(--color-on-dark-2); }
+/* Vorschaubild mit eigener Schrift (Endkarte): bleibt ganz lesbar, Knopf im freien Feld, Hinweis darunter */
+.video-facade.video-facade--card { padding: 0; background: var(--poster) center / cover no-repeat, var(--color-paper-2); }
+.video-facade--card .play { position: absolute; top: 28%; right: 14%; transform: translateY(-50%); background: var(--color-ink); color: var(--color-on-dark); }
+.video-facade--card:hover .play { background: var(--color-ink-2); }
+.video-facade--card:active .play { transform: translateY(-50%) scale(0.96); }
+.video-facade--card .vf-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.vf-consent.vf-consent--below { position: static; max-width: none; width: auto; margin-top: var(--space-xs); background: var(--color-paper-2); color: var(--color-ink-2); }
+.vf-consent.vf-consent--below a { color: var(--color-ink); text-decoration-color: var(--color-accent); }
 .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
 .video-grid .video-facade { padding: var(--space-lg); }
 .video-grid .video-facade .vf-title { font-size: var(--text-xl); }
