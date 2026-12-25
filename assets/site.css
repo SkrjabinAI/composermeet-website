@@ -212,6 +212,11 @@ body, .site-header, .band:not(.contact), .bespoke { background-image: var(--text
 .ev-upcoming .ev-card--text .ev-date-month { font-size: var(--text-lg); margin-top: 0; }
 .ev-upcoming .ev-card--text .ev-body h3 { font-size: var(--text-2xl); }
 .ev-upcoming .ev-card--text .ev-place { font-size: var(--text-md); }
+/* Termin mit Vorschauvideo: Text links, Video rechts */
+.ev-upcoming > .ev-card--video { grid-column: 1 / -1; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--space-2xl); }
+.ev-upcoming > .ev-card--video .ev-date { grid-column: 1; grid-row: 1; }
+.ev-upcoming > .ev-card--video .ev-body { grid-column: 1; grid-row: 2; }
+.ev-upcoming > .ev-card--video .ev-video { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
 .ev-link a { font-weight: 600; text-decoration-color: var(--color-accent); }
 .ev-link a:hover { color: var(--color-accent); }
 .ev-past .ev-card--text .ev-date { aspect-ratio: 4 / 3; align-content: center; padding: var(--space-lg); background: var(--color-paper-2); }
@@ -459,6 +464,9 @@ button.nm[aria-pressed="true"] .nm-name { text-decoration-color: transparent; }
   .ev-upcoming:has(> .ev-card--text) { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
   .ev-upcoming:has(> .ev-card--text)::-webkit-scrollbar { display: none; }
   .ev-upcoming > .ev-card--text { scroll-snap-align: start; }
+  .ev-upcoming:has(> .ev-card--text:only-child) { grid-auto-columns: 100%; }
+  .ev-upcoming > .ev-card--video { grid-column: auto; grid-template-columns: minmax(0, 1fr); }
+  .ev-upcoming > .ev-card--video .ev-body, .ev-upcoming > .ev-card--video .ev-video { grid-column: 1; grid-row: auto; }
   .ev-upcoming > .ev-card[data-persona] .ev-body { padding: var(--space-lg); }
   .concept-lead, .concept-cols, .b-lead, .b-list { grid-column: 1 / -1; }
   .concept-cols { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
